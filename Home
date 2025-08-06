@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The American Union (TAU)</title>
+  <style>
+    body {
+      background-color: #f7f5ed;
+      color: #1a1a1a;
+      font-family: 'Georgia', serif;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background-color: #1a1a1a;
+      color: #f7f5ed;
+      padding: 2rem;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+    section.hero {
+      padding: 3rem 2rem;
+      text-align: center;
+    }
+    section.hero img {
+      max-width: 300px;
+      margin: 2rem auto;
+    }
+    section.hero p {
+      font-size: 1.25rem;
+      max-width: 600px;
+      margin: 0 auto;
+      line-height: 1.6;
+    }
+    footer {
+      background-color: #1a1a1a;
+      color: #f7f5ed;
+      text-align: center;
+      padding: 1rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>The American Union</h1>
+    <p>Truth is our strength. Unity is our creed.</p>
+  </header>
+  <section class="hero">
+    <img src="TAU-logo-placeholder.png" alt="The American Union Logo" />
+    <p>
+      We are not left. We are not right. We are Americans who still believe in truth,
+      strength, and loyalty to one another. We stand for workers, for decency, and
+      for unity in an age of division. Join us.
+    </p>
+  </section>
+  <footer>
+    &copy; 2025 The American Union. All rights reserved.
+  </footer>
+</body>
+</html>
